@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "Metropolis";
+  src: url("fonts/Metropolis-Regular.ttf") format("truetype");
+  
+  font-style: normal;
+}
+@font-face {
+  font-family: "Metropolis-black";
+  src: url("fonts/Metropolis-Bold.ttf") format("truetype");
+  
+  font-style: normal;
+}
+@font-face {
+  font-family: "Metropoliss";
+  src: url("fonts/Metropolis-Light.ttf") format("truetype");
+  
+  font-style: normal;
+}
+body {
+  font-family: "Metropolis", sans-serif;
+}
+
+.destination h1{
+     font-family: "Princess Sofia", cursive;
+}
+.in-depth h1{
+     font-family: "Princess Sofia", cursive;
+}
